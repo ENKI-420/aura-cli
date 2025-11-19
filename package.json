@@ -1,0 +1,44 @@
+{
+  "name": "@dnalang/aura-cli",
+  "version": "1.0.0",
+  "description": "AURA - Autonomous multi-agent swarm orchestrator with NLP2COMMAND interface",
+  "main": "lib/index.js",
+  "bin": {
+    "aura": "./bin/aura.js"
+  },
+  "scripts": {
+    "start": "node bin/aura.js",
+    "dev": "node bin/aura.js swarm --dev",
+    "test": "echo \"Tests coming soon\" && exit 0"
+  },
+  "keywords": [
+    "aura",
+    "multi-agent",
+    "swarm",
+    "orchestrator",
+    "nlp",
+    "quantum",
+    "autonomous",
+    "mesh-network",
+    "dna-lang"
+  ],
+  "author": "DNA-Lang Team",
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "commander": "^11.1.0",
+    "chalk": "^4.1.2",
+    "ora": "^5.4.1",
+    "inquirer": "^8.2.6",
+    "axios": "^1.6.2",
+    "ws": "^8.16.0",
+    "dotenv": "^16.3.1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ENKI-420/aura-cli.git"
+  }
+}
