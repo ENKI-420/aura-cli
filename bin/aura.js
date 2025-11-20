@@ -17,12 +17,13 @@ const orchestrateCommand = require('../commands/orchestrate')
 const nlpCommand = require('../commands/nlp')
 const meshCommand = require('../commands/mesh')
 const quantumCommand = require('../commands/quantum')
+const SolveCommand = require('../commands/solve')
 
 // ASCII art banner
 const banner = `
 ${chalk.cyan('╔═══════════════════════════════════════════════════════╗')}
 ${chalk.cyan('║')}  ${chalk.bold.magenta('AURA')} ${chalk.gray('- Autonomous Unified Recursive Architecture')}  ${chalk.cyan('║')}
-${chalk.cyan('║')}  ${chalk.yellow('ΛΦ = 2.176435×10⁻⁸ s⁻¹')}                              ${chalk.cyan('║')}
+${chalk.cyan('║')}  ${chalk.yellow('ΛΦ = 2.176435×10⁻⁸ s⁻¹')}  ${chalk.green('[Gen 2.0]')}                  ${chalk.cyan('║')}
 ${chalk.cyan('╚═══════════════════════════════════════════════════════╝')}
 `
 
@@ -89,6 +90,18 @@ program
   .option('-s, --shots <shots>', 'Number of shots', '1024')
   .option('-c, --circuit <type>', 'Circuit type (bell, ghz, superposition)', 'bell')
   .action(quantumCommand)
+
+// SOLVE command (Generation 2 - Semantic Cortex)
+program
+  .command('solve <query>')
+  .description('[Gen 2] Advanced NLP processing with Semantic Cortex')
+  .option('-a, --auto-confirm', 'Skip confirmation prompts')
+  .option('-d, --dry-run', 'Show execution plan without running')
+  .option('-v, --verbose', 'Verbose output')
+  .action(async (query, options) => {
+    const solver = new SolveCommand()
+    await solver.execute(query, options)
+  })
 
 // Interactive mode
 program
