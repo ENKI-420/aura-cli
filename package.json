@@ -1,6 +1,6 @@
 {
   "name": "@dnalang-dev/aura-cli",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "AURA - Autonomous multi-agent swarm orchestrator with NLP2COMMAND interface",
   "main": "lib/index.js",
   "bin": {
